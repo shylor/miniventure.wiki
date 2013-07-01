@@ -4,5 +4,5 @@
 ## Miniventure 2 (UI Polish) (Planning)
 * Increase the screen size
 
-## Minicraft 3 (Texture System)
+### Minicraft 3 (Texture System)
 * Nothing Yet
