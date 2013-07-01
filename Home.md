@@ -1,1 +1,1 @@
-[Miniventure Roadmap](Roadmap)
+[Miniventure Roadmap](wiki/Roadmap)
